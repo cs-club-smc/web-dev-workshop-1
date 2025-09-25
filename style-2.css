@@ -1,0 +1,362 @@
+/* Neobrutalism CSS - Raw, Bold, Unapologetic */
+
+/* Reset and Base Styles */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Courier New', monospace;
+  background: #FFFF00;
+  color: #000000;
+  line-height: 1.4;
+  font-weight: bold;
+  font-size: 18px;
+}
+
+/* Typography */
+h1, h2, h3, h4, h5, h6 {
+  font-family: 'Impact', 'Arial Black', sans-serif;
+  text-transform: uppercase;
+  letter-spacing: -1px;
+  margin: 20px 0;
+}
+
+h1 {
+  font-size: 4rem;
+  color: #FF0000;
+  text-shadow: 4px 4px 0px #000000;
+  border: 6px solid #000000;
+  padding: 20px;
+  background: #FFFFFF;
+  transform: rotate(-1deg);
+  margin: 30px 0;
+  position: relative;
+  overflow: hidden;
+}
+
+h1:before {
+  content: "";
+  position: absolute;
+  top: -10px;
+  left: -10px;
+  right: -10px;
+  bottom: -10px;
+  background: linear-gradient(45deg, #FF0000, #00FF00, #0000FF, #FFFF00);
+  z-index: -1;
+  animation: brutal-bg 2s linear infinite;
+}
+
+h1:hover {
+  transform: rotate(0deg) scale(1.05);
+  box-shadow: 10px 10px 0px #000000;
+  transition: all 0.2s ease;
+}
+
+h2 {
+  font-size: 3rem;
+  color: #0000FF;
+  text-shadow: 3px 3px 0px #FFFFFF;
+  border: 4px solid #000000;
+  padding: 15px;
+  background: #00FF00;
+  transform: rotate(0.5deg);
+}
+
+h3 {
+  font-size: 2.5rem;
+  color: #FFFFFF;
+  text-shadow: 2px 2px 0px #000000;
+  background: #FF00FF;
+  border: 3px solid #000000;
+  padding: 10px;
+  transform: rotate(-0.3deg);
+}
+
+p {
+  margin: 15px 15px;
+  padding: 15px;
+  background: #FFFFFF;
+  border: 3px solid #000000;
+  box-shadow: 5px 5px 0px #000000;
+  font-size: 16px;
+  line-height: 1.5;
+  transform: rotate(-0.2deg);
+}
+
+p:nth-child(odd) {
+  background: #A8E6CF;
+  transform: rotate(0.3deg);
+}
+
+p:nth-child(even) {
+  background: #FFEAA7;
+  transform: rotate(-0.3deg);
+}
+
+p:hover {
+  background: #FFFFFF !important;
+  transform: rotate(0deg) scale(1.01);
+  box-shadow: 8px 8px 0px #000000;
+  transition: all 0.1s ease;
+}
+
+/* Images */
+img {
+  max-width: 100%;
+  height: auto;
+  border: 6px solid #000000;
+  box-shadow: 8px 8px 0px #000000;
+  transform: rotate(-1.5deg);
+  margin: 20px 20px;
+  display: block;
+  filter: contrast(1.2) saturate(1.3);
+  position: relative;
+}
+
+img:nth-child(odd) {
+  transform: rotate(1.2deg);
+  border-color: #FF0000;
+}
+
+img:nth-child(even) {
+  transform: rotate(-1.2deg);
+  border-color: #0000FF;
+}
+
+img:hover {
+  transform: rotate(0deg) scale(1.03);
+  box-shadow: 12px 12px 0px #000000;
+  filter: contrast(1.4) saturate(1.5) hue-rotate(10deg);
+  transition: all 0.2s ease;
+  cursor: pointer;
+}
+
+img:active {
+  transform: rotate(0deg) scale(0.98);
+  box-shadow: 4px 4px 0px #000000;
+  filter: invert(1) contrast(2);
+}
+
+/* Image with brutal frame effect */
+img:before {
+  content: "";
+  position: absolute;
+  top: -15px;
+  left: -15px;
+  right: -15px;
+  bottom: -15px;
+  border: 3px dashed #FF00FF;
+  z-index: -1;
+  opacity: 0;
+}
+
+img:hover:before {
+  opacity: 0.7;
+  animation: brutal-shake 0.5s ease-in-out infinite;
+}
+
+/* Div Elements */
+div {
+  margin: 20px 20px;
+  padding: 20px;
+  border: 4px solid #000000;
+  box-shadow: 8px 8px 0px #000000;
+  background: #FFFFFF;
+  position: relative;
+}
+
+div:nth-child(odd) {
+  background: #FF6B6B;
+  transform: rotate(-0.5deg);
+}
+
+div:nth-child(even) {
+  background: #4ECDC4;
+  transform: rotate(0.3deg);
+}
+
+div:hover {
+  transform: rotate(0deg) scale(1.02);
+  transition: transform 0.1s ease;
+  box-shadow: 12px 12px 0px #000000;
+}
+
+/* List Styles */
+ul, ol {
+  margin: 20px 20px;
+  padding: 20px;
+  border: 4px solid #000000;
+  background: #FFFFFF;
+  box-shadow: 6px 6px 0px #000000;
+}
+
+ul {
+  background: #FFE66D;
+  transform: rotate(0.2deg);
+}
+
+ol {
+  background: #FF6B6B;
+  transform: rotate(-0.2deg);
+}
+
+li {
+  margin: 10px 5px;
+  padding: 12px;
+  border: 2px solid #000000;
+  background: #FFFFFF;
+  list-style: none;
+  position: relative;
+  font-weight: bold;
+  box-shadow: 3px 3px 0px #000000;
+}
+
+ul li:before {
+  content: "▲";
+  color: #FF0000;
+  font-weight: bold;
+  font-size: 20px;
+  margin-right: 10px;
+}
+
+ol {
+  counter-reset: brutal-counter;
+}
+
+ol li {
+  counter-increment: brutal-counter;
+}
+
+ol li:before {
+  content: counter(brutal-counter);
+  background: #000000;
+  color: #FFFFFF;
+  font-weight: bold;
+  font-size: 16px;
+  padding: 5px 10px;
+  margin-right: 15px;
+  border-radius: 0;
+  display: inline-block;
+  min-width: 25px;
+  text-align: center;
+}
+
+li:nth-child(odd) {
+  background: #B4F8C8;
+  transform: rotate(-0.3deg);
+}
+
+li:nth-child(even) {
+  background: #FBE7C6;
+  transform: rotate(0.3deg);
+}
+
+li:hover {
+  transform: rotate(0deg);
+  background: #FFFF00 !important;
+  transition: all 0.1s ease;
+  box-shadow: 5px 5px 0px #000000;
+}
+
+/* Links */
+a {
+  color: #0000FF;
+  text-decoration: none;
+  font-weight: bold;
+  border-bottom: 3px solid #0000FF;
+  padding: 2px 4px;
+  background: #FFFFFF;
+}
+
+a:hover {
+  color: #FFFFFF;
+  background: #0000FF;
+  border-bottom: 3px solid #000000;
+  transform: rotate(-1deg);
+  display: inline-block;
+}
+
+/* Form Elements */
+input, textarea, button {
+  font-family: 'Courier New', monospace;
+  font-weight: bold;
+  font-size: 16px;
+  padding: 12px;
+  border: 4px solid #000000;
+  background: #FFFFFF;
+  box-shadow: 4px 4px 0px #000000;
+  margin: 5px 5px;
+}
+
+button {
+  background: #FF00FF;
+  color: #FFFFFF;
+  cursor: pointer;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+button:hover {
+  background: #00FF00;
+  color: #000000;
+  transform: translate(-2px, -2px);
+  box-shadow: 6px 6px 0px #000000;
+}
+
+button:active {
+  transform: translate(0, 0);
+  box-shadow: 2px 2px 0px #000000;
+}
+
+/* Special Effects */
+div:before {
+  content: "";
+  position: absolute;
+  top: -5px;
+  left: -5px;
+  right: -5px;
+  bottom: -5px;
+  background: repeating-linear-gradient(
+    45deg,
+    transparent,
+    transparent 2px,
+    #000000 2px,
+    #000000 4px
+  );
+  z-index: -1;
+  opacity: 0;
+}
+
+div:hover:before {
+  opacity: 0.1;
+}
+
+/* Responsive Brutalism */
+@media (max-width: 768px) {
+  h1 { font-size: 3rem; }
+  h2 { font-size: 2.5rem; }
+  h3 { font-size: 2rem; }
+  
+  div, ul, ol {
+    margin: 15px 15px;
+    padding: 15px;
+  }
+  
+  body {
+    font-size: 16px;
+  }
+}
+
+/* Animation Keyframes */
+@keyframes brutal-shake {
+  0%, 100% { transform: rotate(0deg); }
+  25% { transform: rotate(-1deg); }
+  75% { transform: rotate(1deg); }
+}
+
+div:active, ul:active, ol:active {
+  animation: brutal-shake 0.1s ease-in-out;
+} 
